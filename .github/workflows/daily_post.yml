@@ -3,9 +3,8 @@ name: Daily Educator LinkedIn Post
 
 on:
   schedule:
-    # Runs Monday to Friday at 8:00 AM IST (02:30 AM UTC)
     - cron: '30 2 * * 1-5'
-  workflow_dispatch: # Allows manual trigger anytime
+  workflow_dispatch:
 
 jobs:
   run-automation:
